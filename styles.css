@@ -1,0 +1,292 @@
+/* Tipografía llamativa */
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #fcfbfc;
+    color: #333;
+}
+
+/* Navbar violeta */
+.bg-darkviolet {
+    background-color: #6a0dad !important;
+}
+
+.navbar-brand {
+    font-weight: bold;
+    font-size: 1.3rem;
+}
+
+.nav-link {
+    color: #fff !important;
+    font-weight: 500;
+}
+
+.nav-link:hover {
+    color: #fdfdfd !important;
+}
+
+/* Carrusel */
+.carousel-caption h5 {
+    background: rgba(106, 13, 173, 0.7);
+    padding: 10px;
+    border-radius: 8px;
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+/* Carrusel */
+.carousel-item img {
+    height: 400px;
+    object-fit: cover;
+}
+
+/* Carrusel: imágenes medianas y completas */
+.carousel-item img {
+    max-height: 400px;
+    /* altura mediana */
+    width: auto;
+    /* mantiene proporción */
+    margin: 0 auto;
+    /* centra la imagen */
+    object-fit: contain;
+    /* muestra la imagen completa sin recortar */
+}
+
+@keyframes carrusel {
+
+    0% { margin-left: 0; }
+    20% { margin-left: 0; }
+
+    25% { margin-left: -100%; }
+    45% { margin-left: -100%; }
+
+    50% { margin-left: -200%; }
+    70% { margin-left: -200%; }
+}
+
+
+/* Categorías: imágenes medianas y completas */
+.card img {
+    max-height: 200px;
+    /* altura mediana */
+    width: auto;
+    /* mantiene proporción */
+    object-fit: contain;
+    /* muestra la imagen completa */
+}
+
+
+/* Botones personalizados */
+.btn-violet {
+    background-color: #6a0dad;
+    color: #fff;
+    font-weight: bold;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.btn-violet:hover {
+    background-color: #4b0082;
+    color: #ffccff;
+}
+
+/* Cards de categorías */
+.card {
+    border: 2px solid #6a0dad;
+    border-radius: 12px;
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+.card-title {
+    font-weight: bold;
+    color: #6a0dad;
+}
+
+
+
+/* Ajustes globales */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #e8d6fa;
+}
+
+/* Imágenes siempre adaptables */
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Contenedores principales */
+.container,
+.container-fluid {
+    padding-left: 15px;
+    padding-right: 15px;
+}
+
+/* Títulos */
+h1,
+h2,
+h3 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* Título del formulario de contacto */
+.titulo-contacto {
+    color: #4b0082;
+    /* violeta más oscuro */
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 20px;
+}
+
+/* Formulario centrado y responsive */
+#miFormulario {
+    max-width: 600px;
+    /* ancho máximo en escritorio */
+    width: 95%;
+    /* ocupa casi todo el ancho en móviles */
+    margin: 20px auto;
+    /* centrado horizontal con espacio arriba/abajo */
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 0 10px rgba(106, 13, 173, 0.2);
+}
+
+/* Campos del formulario */
+#miFormulario .form-control {
+    width: 100%;
+    border: 2px solid #6a0dad;
+    border-radius: 8px;
+    padding: 10px;
+    font-size: 1rem;
+    box-sizing: border-box;
+}
+
+#miFormulario .form-control:focus {
+    border-color: #4b0082;
+    box-shadow: 0 0 6px rgba(106, 13, 173, 0.5);
+}
+
+/* Botón responsive */
+.btn-violet {
+    background-color: #6a0dad;
+    color: #fff;
+    font-weight: bold;
+    border-radius: 8px;
+    padding: 10px 20px;
+    transition: 0.3s;
+    width: 100%;
+    /* en móviles ocupa todo el ancho */
+}
+
+.btn-violet:hover {
+    background-color: #4b0082;
+    color: #ffccff;
+}
+
+@media (min-width: 768px) {
+    .btn-violet {
+        width: auto;
+        /* en escritorio vuelve a tamaño normal */
+    }
+}
+
+/* Mensaje de agradecimiento debajo del formulario */
+#mensajeGracias {
+    max-width: 600px;
+    width: 95%;
+    margin: 15px auto;
+    text-align: center;
+    border-radius: 8px;
+    padding: 12px;
+    font-size: 1rem;
+}
+
+/* Estilos para alertas */
+.alert-success {
+    background-color: #d9b3ff;
+    /* violeta claro */
+    color: #4b0082;
+    border: 2px solid #6a0dad;
+}
+
+.alert-danger {
+    background-color: #ffcccc;
+    color: #990000;
+    border: 2px solid #cc0000;
+}
+
+/* Footer responsive y ancho completo */
+footer {
+    width: 100%;
+    background-color: #6a0dad;
+    color: #fff;
+    text-align: center;
+    padding: 20px 0;
+}
+
+footer p {
+    margin: 5px 0;
+    font-size: 0.95rem;
+}
+
+/* Íconos de redes sociales */
+.social-icons {
+    margin-top: 10px;
+}
+
+.social-link {
+    color: #fff;
+    font-size: 1.5rem;
+    margin: 0 10px;
+    transition: color 0.3s;
+}
+
+.social-link:hover {
+    color: #ffccff;
+}
+
+/* Mantener estilo personalizado en la sección Categorías */
+#categorias h2,
+#categorias h3 {
+    color: #6a0dad;
+    /* violeta */
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+#categorias .card {
+    border: 2px solid #6a0dad;
+    border-radius: 10px;
+    transition: transform 0.3s;
+}
+
+#categorias .card:hover {
+    transform: scale(1.03);
+    box-shadow: 0 0 10px rgba(106, 13, 173, 0.3);
+}
+
+/* Color violeta personalizado para el navbar */
+.bg-violet {
+    background-color: #6a0dad;
+    /* violeta */
+}
+
+/* Imagen más delgada en reparacion */
+.container-fluid img {
+    max-height: 300px;
+    /* 🔑 controla el grosor (ajustá el valor) */
+    width: 100%;
+    /* ocupa todo el ancho */
+    object-fit: cover;
+    /* llena el espacio sin deformarse */
+}
+

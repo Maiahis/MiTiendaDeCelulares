@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reparación de Celulares</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- Navbar (igual que en los demás archivos) -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-violet">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="programaprincipal.html">📱 MiTiendaCelulares</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="programaprincipal.html">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="categoria.html">Categoría</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="reparacion.html">Reparación</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Imagen fija más delgada -->
+    <div class="container-fluid p-0">
+        <img src="img/serviciotecnico.jpg" class="img-fluid w-100" alt="Servicio de reparación de celulares">
+    </div>
+
+
+
+    <!-- Sección Reparación -->
+    <div class="container my-5">
+        <h2 class="text-center text-violet">Servicio de Reparación de Celulares</h2>
+        <p class="text-center">Ofrecemos reparación rápida y profesional para todas las marcas: Samsung, Apple, Xiaomi y
+            más.</p>
+        <!-- Aquí van las tarjetas de servicios -->
+    </div>
+
+    <div class="row mt-4">
+        <div class="col-md-4">
+            <div class="card h-100">
+                <img src="img/pantalla.jpg" class="card-img-top" alt="Cambio de pantalla">
+                <div class="card-body">
+                    <h5 class="card-title">Cambio de Pantalla</h5>
+                    <p class="card-text">Reemplazo de pantallas rotas o dañadas con repuestos originales.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card h-100">
+                <img src="img/bateria.jpg" class="card-img-top" alt="Cambio de batería">
+                <div class="card-body">
+                    <h5 class="card-title">Cambio de Batería</h5>
+                    <p class="card-text">Instalación de baterías nuevas para mejorar el rendimiento.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card h-100">
+                <img src="img/software.jpg" class="card-img-top" alt="Reparación de software">
+                <div class="card-body">
+                    <h5 class="card-title">Reparación de Software</h5>
+                    <p class="card-text">Solución de problemas de sistema, actualizaciones y optimización.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white text-center p-3 mt-4">
+        © 2026 Mi Tienda - Todos los derechos reservados
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+
+</html>
